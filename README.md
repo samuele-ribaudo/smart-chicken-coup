@@ -74,7 +74,7 @@ Two physical push buttons let you manually command the door to open or close imm
 ---
 ## 4. The FSM breakdown
 
-The system utilizes **5 distinct operational states**:
+The system utilizes 5 distinct operational states:
 
 1. **`COOP_OPEN`**: The door is fully open. The motor is off.
 2. **`COOP_CLOSING`**: The motor is actively driving the door downward. Timer tracking is active.
@@ -83,7 +83,7 @@ The system utilizes **5 distinct operational states**:
 5. **`FORCE_REVERSE`**: The door was closing, but an entrance IR beam was blocked. The motor immediately reverses upward for safety.
 
 
-### Crucial variables for edge-triggering and safety
+#### Crucial variables for edge-triggering and safety
 
 To make the software remember your manual buttons and ignore conflicting day/night rules until the next sunrise or sunset, your code will track these global states:
 
