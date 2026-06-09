@@ -1,7 +1,7 @@
 # Smart chicken coop
 
 ## 1. Project description
-The Smart Chicken Coop is an automated safety and monitoring system designed to manage a coop door and track a chicken's movements. At its core, the project uses an ATmega328P microcontroller (eg. Arduino Nano) to handle two main jobs: automating the door based on real world conditions, and keeping the chicken safe from predators.
+The Smart Chicken Coop is an automated system designed to manage a coop door and track a chicken's movements. At its core, the project uses an ATmega328P microcontroller (eg. Arduino Nano) to handle two main jobs: automating the door based on real world conditions, and keeping the chicken safe from predators.
 
 Instead of just opening and closing the door blindly on a simple timer, the system uses "smart" logic. It reads light levels from multiple angles to decide when it is day or night, counts when the chicken walks in or out of the coop and verifies that the chicken is safely resting on its perch before shutting the door for the night. It also includes manual control buttons that let a human take over at any time, with a built in software memory that resets back to automatic mode when the next sunrise or sunset happens.
 
