@@ -126,13 +126,12 @@ To make the software remember your manual buttons and ignore conflicting day/nig
 | --- | --- | --- | --- |
 | ATmega328P Development Board | 1 | Arduino Nano V3 Compatible Board (with CH340 chip) | €3.95 ([roboter-bausatz↗](https://www.roboter-bausatz.de/p/nano-mega328p-v3.0-usb-ch340-modul)) |
 | L293D Dual H-Bridge Motor Driver IC | 1 | Standard 16-pin DIP packaging for breadboard mounting | Lab Inventory / €3,15 ([roboter-bausatz↗](https://www.roboter-bausatz.de/p/mini-motortreiber-l293d)) |
-| 12V DC Gearmotor (Metal Gear) | 1 | High-torque mechanical power for the door. (Model 25GA370, 12V, 100 RPM). | €9.75 ([Roboter-Bausatz ↗](https://www.roboter-bausatz.de/p/dc-motor-mit-metallgetriebe-25ga370-12v-100-rpm)) |
-| 12V DC Power Supply (Netzteil) | 1 | Essential external power source for the motor. (12V, 1A or 2A, 5.5x2.1mm plug). | ~€5.90 ([BerryBase ↗](https://www.berrybase.de/strom/netzteile/stecker-tischnetzteile-mit-hohlstecker/)) |
-| DC Jack to Screw Terminal Adapter | 1 | Allows you to plug the 12V power supply directly into wires going to the L293D board without cutting cables. | ~€1.00 (Search: "DC Hohlstecker Schraubklemme" on BerryBase) |
-| Active Infrared Barrier Pairs | 3 | Through-beam transmitter and receiver sets (5V logic) for the entrance counters and perch safety check. | ~€4.00/ea ([Eckstein Shop ↗](https://eckstein-shop.de/)) |
-| Photoresistors (5mm LDR) | 2 | Light-dependent tracking for the dual-point spatial sensing (Day/Night transition). | ~€0.50/ea ([Roboter-Bausatz ↗](https://www.roboter-bausatz.de/projekte/lichtsensor-fotowiderstand-mit-arduino-auslesen)) |
-| Tactile Input Switches | 1 | Pack of 10 micro-switches (e.g., 12x12mm) for mechanical override triggers (Manual Open/Close). | €1.29 ([Roboter-Bausatz ↗](https://www.roboter-bausatz.de/p/10x-taster-druckknopf-microtaster-12x12x7-3mm-tht)) |
+| 12V DC Motor | 1 | High-torque mechanical power for the door. |  |
+| 12V DC Power Supply | 1 | Essential external power source for the motor. (12V, 1A or 2A. |  |
+| Active Infrared Barrier Pairs | 3 | Through-beam transmitter and receiver sets (5V logic) for the entrance counters and perch safety check. | |
+| Photoresistors | 2 | Light-dependent tracking for the dual-point spatial sensing (Day/Night transition). | Lab Inventory |
+| Input Push Switches | 1 | Pack of 10 micro-switches (e.g., 12x12mm) for mechanical override triggers (Manual Open/Close). |  |
 | Assorted Resistors, Wires & Breadboard | 1 | Pull-ups for buttons, 1kΩ / 10kΩ resistors for the LDR voltage dividers, and general circuit routing. | Lab Inventory |
-| PLA Filament (3D Printing) | 1 | Material for printing custom door and structural frames (Task 2.1). | Lab Inventory / School FabLab |
+| PLA Filament (3D Printing) | 1 | Material for printing custom door and structural frames (Task 2.1). | Lab Inventory |
 
 ---
