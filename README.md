@@ -130,7 +130,7 @@ To make the software remember your manual buttons and ignore conflicting day/nig
 | 12V DC Power Supply | 1 | Essential external power source for the motor. (12V, 1A or 2A. |  |
 | Active Infrared Barrier Pairs | 3 | Through-beam transmitter and receiver sets (5V logic) for the entrance counters and perch safety check. | |
 | Photoresistors | 2 | Light-dependent tracking for the dual-point spatial sensing (Day/Night transition). | Lab Inventory |
-| Input Push Switches | 1 | Pack of 10 micro-switches (e.g., 12x12mm) for mechanical override triggers (Manual Open/Close). |  |
+| Push Buttons| 2 |  for mechanical override triggers (Manual Open/Close). |  €0.59 cad. ([roboter-bausatz↗](https://www.roboter-bausatz.de/p/schwarzer-mini-push-button)) |
 | Assorted Resistors, Wires & Breadboard | 1 | Pull-ups for buttons, 1kΩ / 10kΩ resistors for the LDR voltage dividers, and general circuit routing. | Lab Inventory |
 | PLA Filament (3D Printing) | 1 | Material for printing custom door and structural frames (Task 2.1). | Lab Inventory |
 
